@@ -1,5 +1,2 @@
-hasbiy bot
+hasbiy adalah manusia dan manusia adalah hasbiy
 -
-*playbotwa
-*halo
-*tes
